@@ -7,11 +7,24 @@
         mc:Ignorable="d"
         Title="MainWindow" Height="450" Width="800">
     <Grid>
+        <Grid.Background>
+            <RadialGradientBrush>
+                <GradientStop Color="#FFB73B5D"/>
+                <GradientStop Color="White" Offset="1"/>
+            </RadialGradientBrush>
+        </Grid.Background>
         <DataGrid Name="dataGridView1" AutoGenerateColumns="True" 
-                  Margin="184,85,184,26" IsReadOnly="True" 
+                  Margin="184,85,184,85" IsReadOnly="True" 
                   CanUserAddRows="False" HeadersVisibility="None" />
-        <Button Name ="button1" Content="выполнить" HorizontalAlignment="Left" Margin="184,24,0,0" VerticalAlignment="Top" Click="button1_Click_1"/>
-        <TextBox Name ="textBox1"  HorizontalAlignment="Center" Margin="0,24,0,0" TextWrapping="Wrap" Text="бе" VerticalAlignment="Top" Width="192" Height="20"/>
+        <Button  Name ="button1" Content="выполнить" HorizontalAlignment="Left" Margin="184,24,0,0" VerticalAlignment="Top" Click="button1_Click_1" Foreground="#FFB73B5D" BorderBrush="#FFB73B5D">
+            <Button.Background>
+                <LinearGradientBrush EndPoint="0.5,1" StartPoint="0.5,0">
+                    <GradientStop Color="#FFEFABAB"/>
+                    <GradientStop Color="#FFFFB2DC" Offset="1"/>
+                </LinearGradientBrush>
+            </Button.Background>
+        </Button>
+        <TextBox Name ="textBox1"  HorizontalAlignment="Left" Margin="322,24,0,0" TextWrapping="Wrap" Text="бе" VerticalAlignment="Top" Width="294" Height="20" BorderBrush="#FFB73B5D" Foreground="#FFB73B5D"/>
 
     </Grid>
 </Window>
